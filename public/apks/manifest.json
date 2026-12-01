@@ -1,6 +1,6 @@
 {
   "site": "APK Hub",
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "apps": [
     {
       "id": "nightline-express",
@@ -93,21 +93,21 @@
     {
       "id": "miao-night-kitchen",
       "name": "喵夜魔法厨房",
-      "version": "2.16.0",
+      "version": "2.17.0",
       "abi": "arm64-v8a",
       "engine": "Godot 4.7.2",
       "min_sdk": "24",
-      "desc": "四灶台开局爆炒，精英可读招反击，角色动作和无限楼层画面更新。",
+      "desc": "深夜魔法厨房史诗级前端重构：统一暮色星光设计系统、主菜单释出厨房原画、升级卡/Boss血条/技能星徽/雷达小地图全面升级。",
       "tags": [
         "猫咪",
         "肉鸽",
         "弹幕",
         "联机"
       ],
-      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.16.0-arm64.apk",
-      "size": 49113921,
-      "sha256": "e69b10480165c075c1226902f24507017dffc39160d615e39a7c40871c145255",
-      "added": "2026-11-22",
+      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.17.0-arm64.apk",
+      "size": 49134552,
+      "sha256": "a8153a142626f0628a5bb6c35f8e4a247d6384c4028f44902af70f4bb3cc04b6",
+      "added": "2026-12-02",
       "extra_files": []
     }
   ]
