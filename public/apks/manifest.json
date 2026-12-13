@@ -1,6 +1,6 @@
 {
   "site": "APK Hub",
-  "updated": "2026-12-03",
+  "updated": "2026-12-13",
   "apps": [
     {
       "id": "nightline-express",
@@ -93,21 +93,21 @@
     {
       "id": "miao-night-kitchen",
       "name": "喵夜魔法厨房",
-      "version": "2.18.0",
+      "version": "2.19.6",
       "abi": "arm64-v8a",
       "engine": "Godot 4.7.2",
       "min_sdk": "24",
-      "desc": "局内战场表现史诗级优化：2.5D柔和渐变投影与厨房家具雕饰、旋转餐盘风刃与沸腾区冒泡、角色冲刺光带与精英/Boss旋转魔法阵、世界层低血/首领氛围及雕花星光楼梯光门（v2.18.0）",
+      "desc": "开局备料、守灶、出餐，攒满火候就能回锅爆炒！四条厨具进化路线、夜班加单和队友救场技能现已加入。厨房画面焕新，11 首配乐重新编曲，联机时与队友一起听见首领登场。",
       "tags": [
         "roguelite",
         "action",
         "coop",
         "cat"
       ],
-      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.18.0-arm64.apk",
-      "size": 49171571,
-      "sha256": "98d9e8115f205efbbc32fe8433dceaad5f88789b5826e63fb5f78537357c1676",
-      "added": "2026-12-03",
+      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.19.6-arm64.apk",
+      "size": 51864081,
+      "sha256": "bffc5c72cbc5935bbb69c42400eedb06ab2478002f62e4f43346926ba2700f48",
+      "added": "2026-12-13",
       "extra_files": []
     }
   ]
