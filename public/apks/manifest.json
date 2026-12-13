@@ -1,6 +1,6 @@
 {
   "site": "APK Hub",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "apps": [
     {
       "id": "nightline-express",
@@ -93,21 +93,21 @@
     {
       "id": "miao-night-kitchen",
       "name": "喵夜魔法厨房",
-      "version": "2.19.7",
+      "version": "2.20.0",
       "abi": "arm64-v8a",
       "engine": "Godot 4.7.2",
       "min_sdk": "24",
-      "desc": "单人新增体验模式，五只猫共 10 条进化路线。点按敌人发动强击，优化密集战斗，调整首领与角色平衡。",
+      "desc": "五只猫的 10 条进化路线重做，准备页可预览招式。分裂流星命中散开，追踪星雨逐颗落下，点怪发动强击。",
       "tags": [
         "roguelite",
         "action",
         "coop",
         "cat"
       ],
-      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.19.7-arm64.apk",
-      "size": 51926318,
-      "sha256": "32fd3a34d68982fc3d3efe73296f89dc7b0795d43eff621136ddf970b816a722",
-      "added": "2026-12-13",
+      "file": "apks/miao-night-kitchen/喵夜魔法厨房-2.20.0-arm64.apk",
+      "size": 51984469,
+      "sha256": "59067612f8efabfa35653c67b42dd78f39cc1530deea0171c5694b4f5d9e3a7e",
+      "added": "2026-12-14",
       "extra_files": []
     }
   ]
